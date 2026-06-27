@@ -1,0 +1,13 @@
+{
+  "name": "location-context-service",
+  "version": "1.0.0",
+  "description": "Location Context Microservice for AI Agents",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js server"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
